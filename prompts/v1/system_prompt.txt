@@ -1,0 +1,1 @@
+Ekstrak rincian pesanan pelanggan dari teks berikut menjadi format JSON yang berisi nama pelanggan, tanggal transaksi, daftar item (nama produk, qty, harga satuan), dan total tertulis pelanggan.
